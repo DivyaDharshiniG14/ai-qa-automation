@@ -1,0 +1,8 @@
+Feature: User Authentication (Login Module)
+Target URL: https://www.saucedemo.com/
+
+Requirements:
+1. Valid users (e.g., standard_user / secret_sauce) must be able to log in and be redirected to the inventory dashboard (/inventory.html).
+2. Locked-out users (locked_out_user / secret_sauce) must be blocked from logging in and shown a clear error message stating the user has been locked out.
+3. Invalid credentials (wrong username or wrong password) must fail authentication and display an error alert.
+4. Empty username or empty password fields must trigger client-side validation error messages without crashing the page.

@@ -1,0 +1,5 @@
+google-genai
+python-dotenv
+selenium
+pytest
+pytest-html
